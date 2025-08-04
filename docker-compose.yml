@@ -1,0 +1,22 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ppe-monitoring
+    ports:
+      - "4879:4879"
+    volumes:
+      - .:/app
+    environment:
+      FLASK_APP: dashboard/app.py
+      NVIDIA_VISIBLE_DEVICES: all
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - capabilities: [gpu]
+    runtime: nvidia
+
+volumes:
+  pgdata:
