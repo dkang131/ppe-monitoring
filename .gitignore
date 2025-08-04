@@ -1,0 +1,9 @@
+.venv/
+.vercel/
+__pycache__/
+
+train/
+
+sys.py
+ppe_test.jpg
+*.jpg

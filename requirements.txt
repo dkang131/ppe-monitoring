@@ -1,0 +1,5 @@
+flask
+lap
+opencv-python
+shapely
+ultralytics
